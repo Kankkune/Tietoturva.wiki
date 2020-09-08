@@ -1,6 +1,6 @@
 Käyttäjien tärkeimmät asetukset voidaan dokumentoida PoweShell-skriptillä `KäyttäjätTSVTiedostoon.ps1`
 
-´´´powershell
+``` powershell
 # Haetaan AD-käyttäjän olennaiset tiedot
 
 # Kysytään käyttäjältä, minkä nimiseen tiedostoon käyttäjät dokumentoidaan
@@ -11,4 +11,4 @@ $Käyttäjät = Get-ADUser -Filter * -Properties AccountExpirationDate, Office, 
 
 # Putkitetaan tiedot CSV-tiedostoon
 $Käyttäjät | Export-Csv -Encoding Unicode -Delimiter "`t" -Path $Tiedosto
-´´´
+```
